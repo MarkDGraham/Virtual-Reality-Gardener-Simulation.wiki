@@ -11,7 +11,7 @@ Developers:
  - Parker Nelms
 
 Software:
- - Unity3d
- -- Version: 2020.3.33f1
- - Blender
- -- Version: 2.93
+ * Unity3d
+ - Version: 2020.3.33f1
+ * Blender
+ - Version: 2.93
