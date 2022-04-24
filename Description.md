@@ -2,7 +2,7 @@
 ## A University of Nevada, Reno CS/PSY 484: Virtual Reality Project
 
 Description:
-  Welcome to a world of understanding, where the user can learn information about the life of gardening through interaction. Here the user can interact with plants of different types, learn different types of growing cycles, and see the different levels of plant lifecycles in real-time. Additionally, the user can do this all while in the comfort of their own home and still feel emersed in the experience. 
+Welcome to a world of understanding, where the user can learn information about the life of gardening through interaction. Here the user can interact with plants of different types, learn different types of growing cycles, and see the different levels of plant lifecycles in real-time. Additionally, the user can do this all while in the comfort of their own home and still feel emersed in the experience. 
 
 Developers:
  - Bailey Fasick
